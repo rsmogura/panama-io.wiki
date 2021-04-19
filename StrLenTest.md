@@ -14,12 +14,6 @@ StrLenTest.panama_strlen                              100  avgt   30  150.086 ? 
 StrLenTest.panama_strlen_arena                          5  avgt   30   35.880 ?  0.321  ns/op
 StrLenTest.panama_strlen_arena                         20  avgt   30   49.218 ?  1.793  ns/op
 StrLenTest.panama_strlen_arena                        100  avgt    9   96.807 ? 10.564  ns/op
-StrLenTest.panama_strlen_memsegmentpool_allocator       5  avgt   30   38.764 ?  0.933  ns/op
-StrLenTest.panama_strlen_memsegmentpool_allocator      20  avgt   30   45.876 ?  0.998  ns/op
-StrLenTest.panama_strlen_memsegmentpool_allocator     100  avgt   30   63.319 ?  1.602  ns/op
-StrLenTest.panama_strlen_memsegmentpool_direct          5  avgt   30   69.381 ?  0.369  ns/op
-StrLenTest.panama_strlen_memsegmentpool_direct         20  avgt   30   77.827 ?  0.387  ns/op
-StrLenTest.panama_strlen_memsegmentpool_direct        100  avgt   30  110.775 ?  1.403  ns/op
 StrLenTest.panama_strlen_prefix                         5  avgt   30   26.865 ?  0.756  ns/op
 StrLenTest.panama_strlen_prefix                        20  avgt   30   32.657 ?  0.188  ns/op
 StrLenTest.panama_strlen_prefix                       100  avgt   30   61.335 ?  0.169  ns/op
@@ -31,10 +25,10 @@ StrLenTest.panama_strlen_unsafe_trivial                20  avgt   30   32.601 ? 
 StrLenTest.panama_strlen_unsafe_trivial               100  avgt   30   61.880 ?  1.491  ns/op
 ```
 ```
-StrLenTest.panama_strlen_memsegmentpool_allocator       5  avgt   30   38.764 ?  0.933  ns/op
-StrLenTest.panama_strlen_memsegmentpool_allocator      20  avgt   30   45.876 ?  0.998  ns/op
-StrLenTest.panama_strlen_memsegmentpool_allocator     100  avgt   30   63.319 ?  1.602  ns/op
-StrLenTest.panama_strlen_memsegmentpool_direct          5  avgt   30   69.381 ?  0.369  ns/op
-StrLenTest.panama_strlen_memsegmentpool_direct         20  avgt   30   77.827 ?  0.387  ns/op
-StrLenTest.panama_strlen_memsegmentpool_direct        100  avgt   30  110.775 ?  1.403  ns/op
+StrLenTest.panama_strlen_memsegmentpool_allocator       5  avgt   30   76.122 ? 5.651  ns/op
+StrLenTest.panama_strlen_memsegmentpool_allocator      20  avgt   30   71.541 ? 0.546  ns/op
+StrLenTest.panama_strlen_memsegmentpool_allocator     100  avgt   30   89.040 ? 0.912  ns/op
+StrLenTest.panama_strlen_memsegmentpool_direct          5  avgt   30   69.233 ? 0.585  ns/op
+StrLenTest.panama_strlen_memsegmentpool_direct         20  avgt   30   77.236 ? 0.355  ns/op
+StrLenTest.panama_strlen_memsegmentpool_direct        100  avgt   30  109.619 ? 0.458  ns/op
 ```
